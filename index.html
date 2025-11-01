@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌿 AI Smart Farming Recommendation</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🌾 AI Smart Farming Recommendation</h1>
+    <p>Get intelligent crop suggestions based on soil and weather conditions!</p>
+  </header>
+
+  <main>
+    <section class="input-section">
+      <h2>🌱 Enter Field Data</h2>
+      <label>Soil pH:
+        <input id="soilPh" type="number" step="0.1" value="6.5">
+      </label>
+      <label>Temperature (°C):
+        <input id="temperature" type="number" value="25">
+      </label>
+      <label>Rainfall (mm/month):
+        <input id="rainfall" type="number" value="150">
+      </label>
+      <label>Soil Type:
+        <select id="soilType">
+          <option value="loamy">Loamy</option>
+          <option value="sandy">Sandy</option>
+          <option value="clay">Clay</option>
+        </select>
+      </label>
+      <button onclick="recommend()">🌻 Recommend Crop</button>
+      <button onclick="resetForm()" class="secondary">🔁 Reset</button>
+    </section>
+
+    <section class="output-section">
+      <h2>🌾 Recommendation Result</h2>
+      <div class="card">
+        <h3 id="recommendation">--</h3>
+        <p id="details"></p>
+        <p id="fertilizer"></p>
+        <p id="irrigation"></p>
+      </div>
+
+      <canvas id="chart" width="400" height="200"></canvas>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Smart Farming AI | Designed with 💚 for sustainability</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,110 @@
+/* 🌿 Colorful Smart Farming Theme */
+:root {
+  --primary: #2b9348;
+  --secondary: #55a630;
+  --accent: #80b918;
+  --bg: #f0fff4;
+  --text-dark: #1a1a1a;
+  --white: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #d8f3dc, #f0fff4);
+  color: var(--text-dark);
+}
+
+header {
+  text-align: center;
+  background: linear-gradient(90deg, #2b9348, #55a630);
+  color: var(--white);
+  padding: 20px 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+header p {
+  font-size: 1.1em;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.input-section, .output-section {
+  background: var(--white);
+  padding: 20px;
+  margin: 15px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  width: 420px;
+  transition: transform 0.2s;
+}
+.input-section:hover, .output-section:hover {
+  transform: scale(1.02);
+}
+
+h2 {
+  color: var(--primary);
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 8px;
+}
+
+label {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #cce3de;
+  border-radius: 8px;
+  margin-top: 5px;
+  font-size: 1em;
+}
+
+button {
+  background: var(--primary);
+  color: var(--white);
+  border: none;
+  border-radius: 10px;
+  padding: 10px 16px;
+  margin-right: 10px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background 0.3s;
+}
+button:hover {
+  background: var(--secondary);
+}
+button.secondary {
+  background: #adb5bd;
+}
+button.secondary:hover {
+  background: #6c757d;
+}
+
+.card {
+  background: #e9f5ee;
+  border-left: 6px solid var(--primary);
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+footer {
+  text-align: center;
+  background: #2b9348;
+  color: var(--white);
+  padding: 12px;
+  font-size: 0.9em;
+}
